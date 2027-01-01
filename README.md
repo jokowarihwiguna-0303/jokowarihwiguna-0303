@@ -13,12 +13,12 @@ Hitung biaya sebenarnya sebelum meminjam secara online: uang yang benar-benar di
 
 ## Cara saya bekerja
 
-Saya bukan programmer. Ide, aturan, dan pengujian saya tentukan sendiri, sedangkan kodenya dibuat dengan bantuan AI (Bolt). Rumus dan angka saya cek manual. Jika Anda menemukan kesalahan, mohon beri tahu lewat Issues.
+Saya bukan programmer. Ide, aturan, dan pengujian saya tentukan sendiri, sedangkan kodenya dibuat dengan bantuan AI. Rumus dan angka saya cek manual. Jika Anda menemukan kesalahan, mohon beri tahu lewat Issues.
 
 ## Karya tulis
 
-- Instagram dan Threads: [@jokoart.id]
-- Blog [tulishttps://jokowarihwiguna.blogspot.com/?m=1]
+- Instagram dan Threads: @jokoart.id
+- Blog [https://jokowarihwiguna.blogspot.com/?m=1]
 - Buku: Bagaskara
 
 ## Hubungi saya
